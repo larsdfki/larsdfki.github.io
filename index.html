@@ -165,9 +165,19 @@ footer {
             <div class="pub-details">
                 <h3 class="pub-title">This Is Taking Too Long - Investigating Time as a Proxy for Energy Consumption of LLMs</h3>
                 <p class="authors">Lars Krupp, Daniel Geißler, Francisco M. Calatrava-Nicolas, Vishal Banwari, Paul Lukowicz, Jakob Karolus</p>
-                <p class="venue">to be published, PerCom (2026) Workshop Paper</p>
+                <p class="venue">PerCom (2026) Workshop Paper</p>
                 <p class="abstract"><strong>Abstract:</strong> The energy consumption of Large Language Models (LLMs) is raising growing concerns due to their adverse effects on environmental stability and resource use. Yet, these energy costs remain largely opaque to users, especially when models are accessed through an API, a black box in which all information depends on what providers choose to disclose. In this work, we investigate inference time measurements as a proxy to approximate the associated energy costs of API-based LLMs. We ground our approach by comparing our estimations with actual energy measurements from locally hosted equivalents. Our results show that time measurements allow us to infer GPU models for API-based LLMs, grounding our energy cost estimations. Our work aims to create means for understanding the associated energy costs of API-based LLMs, especially for end users.</p>
-                <a href="https://arxiv.org/abs/2603.15699" class="source-link" target="_blank">View Publication</a>
+                <a href="https://ieeexplore.ieee.org/abstract/document/11585271" class="source-link" target="_blank">View Publication</a>
+            </div>
+        </div>
+
+        <div class="pub-card">
+            <div class="pub-details">
+                <h3 class="pub-title">The Real Cost of Context: Predicting Compute Time and Energy Consumption in LLM Prefill and Decode Phases</h3>
+                <p class="authors">Lars Krupp, Daniel Geißler, Francisco M. Calatrava-Nicolas, Stefan Gerd Fritsch, Paul Lukowicz, Jakob Karolus</p>
+                <p class="venue">ArXiV</p>
+                <p class="abstract"><strong>Abstract:</strong> The integration of Large Language Models (LLMs) into agentic architectures has substantially increased token consumption, raising concerns about their energy footprint. Yet, estimating the energy consumption of proprietary API-based models remains challenging, and existing approaches focus primarily on generated output tokens while overlooking the impact of the large input contexts characteristic of agentic workflows. To address this gap, we systematically profile compute time and energy consumption across a wide range of prefill (input) and decode (output) token lengths. Using generalized linear models, we show that decode compute time and energy scale linearly with output length, whereas prefill compute time and energy exhibit both linear and quadratic scaling with input length. These findings demonstrate that input context becomes a relevant factor for large-context workloads. Furthermore, we show that compute time serves as a reliable proxy for energy consumption when direct energy measurements are unavailable. Our mapping framework enables precise energy estimation and supports more sustainable deployment decisions for agentic AI.</p>
+                <a href="https://arxiv.org/abs/2610.39621" class="source-link" target="_blank">View Publication</a>
             </div>
         </div>
     </section>
